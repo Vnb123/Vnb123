@@ -33,6 +33,6 @@ Always exploring new tech and making things that **shine in both code and design
 
 ## 📊 GitHub Stats
 
-![Vnb123's GitHub stats](https://vnb-github-readme-stats.vercel.app/api?username=Vnb123&show_icons=true&theme=vue&include_all_commits=true)
+![Vnb123's GitHub stats](https://vnb-github-readme-stats.vercel.app/api?username=Vnb123&show_icons=true&theme=vue&include_all_commits=true&show=reviews,prs_merged,prs_merged_percentage)
 
 ![Top Languages](https://vnb-github-readme-stats.vercel.app/api/top-langs/?username=Vnb123&layout=compact&theme=vue)
